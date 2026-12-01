@@ -43,4 +43,5 @@ Sistema de autoatendimento e gestão operacional de lanchonetes, desenvolvido em
 
 ## Contato
 
-- GitHub: [repi13](https://github.com/repi13)
+- [LinkedIn](https://www.linkedin.com/in/edubachhs)
+- [GitHub](https://github.com/repi13)
