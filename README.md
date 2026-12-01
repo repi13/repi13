@@ -9,20 +9,21 @@
   English · <a href="./README.pt-br.md">Português</a>
 </p>
 
-Systems Analysis and Development student at UNISUL, interested in software engineering, back-end development and DevOps.
+Systems Analysis and Development student at UNISUL, interested in software engineering, back-end development, DevOps and data engineering.
 
 I enjoy solving problems, understanding how systems work and turning ideas into reliable software through continuous learning and practical experience.
 
-**Currently:** improving my skills in Java, Spring Boot, software architecture and software quality.
+**Currently:** improving my skills in Java, Spring Boot, software architecture and software quality, while expanding my foundational knowledge of Python and data engineering.
 
 ## Tools
 
 | Category | Technologies |
 | :--- | :--- |
-| Languages | Java / SQL |
+| Languages | Java / SQL / Python (Basic) |
 | Back-end | Spring Boot / REST APIs / JPA / Hibernate |
 | Databases | PostgreSQL / MySQL / Flyway |
 | DevOps | Docker / GitHub Actions / CI/CD |
+| Data Engineering | Foundational knowledge |
 | Testing | JUnit / Mockito |
 | Code quality | SonarCloud / JaCoCo |
 | Tools | Maven / IntelliJ IDEA / VS Code / DBeaver |
@@ -37,7 +38,7 @@ Self-service and operational management system for snack bars, developed collabo
 `Java` `Spring Boot` `PostgreSQL` `Docker`
 
 - 194 automated tests passed
-- 96.8% code coverage
+- 96.8% code coverage within the final analysis scope
 - Quality Gate passed
 - Automated CI pipeline
 
