@@ -43,4 +43,5 @@ Self-service and operational management system for snack bars, developed collabo
 
 ## Connect
 
-- GitHub: [repi13](https://github.com/repi13)
+- [LinkedIn](https://www.linkedin.com/in/edubachhs)
+- [GitHub](https://github.com/repi13)
