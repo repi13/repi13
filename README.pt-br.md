@@ -19,7 +19,7 @@ Gosto de resolver problemas, entender como os sistemas funcionam e transformar i
 
 | Categoria | Tecnologias |
 | :--- | :--- |
-| Linguagens | Java / SQL / Python (Básico) |
+| Linguagens | Java / SQL / Python |
 | Back-end | Spring Boot / APIs REST / JPA / Hibernate |
 | Banco de dados | PostgreSQL / MySQL / Flyway |
 | DevOps | Docker / GitHub Actions / CI/CD |
