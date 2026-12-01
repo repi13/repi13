@@ -19,7 +19,7 @@ I enjoy solving problems, understanding how systems work and turning ideas into 
 
 | Category | Technologies |
 | :--- | :--- |
-| Languages | Java / SQL / Python (Basic) |
+| Languages | Java / SQL / Python |
 | Back-end | Spring Boot / REST APIs / JPA / Hibernate |
 | Databases | PostgreSQL / MySQL / Flyway |
 | DevOps | Docker / GitHub Actions / CI/CD |
